@@ -1,0 +1,14 @@
+{
+  "name": "nios-full-stack",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix nios-backend install && npm --prefix nios-web install",
+    "dev": "node run-both.mjs dev",
+    "start": "node run-both.mjs start",
+    "dev:backend": "npm --prefix nios-backend run dev",
+    "dev:frontend": "npm --prefix nios-web run dev",
+    "build": "npm --prefix nios-backend run build && npm --prefix nios-web run build",
+    "db:setup": "npm --prefix nios-backend run db:setup && node nios-backend/database/import_scraped_to_mysql.mjs"
+  }
+}

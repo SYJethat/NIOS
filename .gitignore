@@ -1,0 +1,29 @@
+# Dependencies
+**/node_modules/
+/.pnp
+.pnp.*
+
+# Build outputs
+**/.next/
+**/out/
+**/build/
+**/coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Large runtime uploads & local data (98GB+ media)
+nios-backend/data/uploads/
+nios-backend/uploads/
+
+# Logs & OS files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.DS_Store
+*.pem
